@@ -20,14 +20,6 @@ Backend and infrastructure, mostly in C, C++ and Python on Linux.
 
 ---
 
-## Experience
-
-**GDG RBU Nagpur, MAC team** (2026 – present)
-- Member of the ML, app dev and cloud team
-- Working on CI/CD for Quizora-B, the team's live leaderboard quiz app: Dockerized Next.js, GitHub Actions to Docker Hub, auto-deploy to EC2
-
----
-
 ## Projects
 
 - [**memory-orbs**](https://github.com/Awesome-00/memory-orbs): local memory engine for chatbots (FastAPI, SQLite, Ollama)
@@ -40,12 +32,12 @@ Backend and infrastructure, mostly in C, C++ and Python on Linux.
 
 ## Education
 
-**B.Tech in Computer Science and Engineering**, RCOEM, Nagpur (2025–2029)
+**B.Tech in Computer Science and Engineering**, RBU, Nagpur (2025–2029)
 
 ---
 
 ## Contact
 
-- **Email:** [you@example.com](mailto:you@example.com)
-- **LinkedIn:** [your-handle](https://linkedin.com/in/your-handle)
+- **Email:** [sommoghe@gmail.com](mailto:sommoghe@gmail.com)
+- **LinkedIn:** [Som Moghe](https://www.linkedin.com/in/som-moghe/)
 - **GitHub:** [Awesome-00](https://github.com/Awesome-00)
